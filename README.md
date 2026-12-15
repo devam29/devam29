@@ -35,8 +35,9 @@ Co-authored adaptation of the SAM2 foundation model for automatic segmentation o
 &rarr; [Paper (IEEE TGRS)](https://doi.org/10.1109/TGRS.2026.3678420)
 
 **Other Public Projects**
+- **[Impact500](https://github.com/devam29/Impact500)** — Sustainability & emissions scoring pipeline (CDP, SBTi, Climate TRACE) and SvelteKit explorer for S&P 500 companies.
 - **[OrbitWatch](https://github.com/devam29/orbitwatch)** — Real-time 3D Earth satellite tracking and Earth observation web application (`satellite.js`, JavaScript).
-- **[DeutschReel](https://github.com/devam29/deutschreel)** — Web application built for German language learning.
+- **[DeutschReel](https://github.com/devam29/deutschreel)** — Interactive German learning web app (A1–B1 Goethe vocabulary & grammar, Next.js 15 & TypeScript).
 
 ---
 
@@ -46,4 +47,4 @@ Co-authored adaptation of the SAM2 foundation model for automatic segmentation o
 - **Earth Observation & Weather:** Sentinel-1/2, EnMAP, Hyperspectral, GNSS, ERA5, NetCDF, GRIB
 - **Geospatial & Hazards:** GeoPandas, Rasterio, QGIS, ArcGIS, xarray, HEC-RAS, SWAT
 
-Zurich, Switzerland &middot; Open to full-time graduate roles and 6-month internships in Switzerland from May 2027.
+Zurich, Switzerland &middot; Open to full-time graduate roles and internships in Switzerland from May 2027.
