@@ -5,7 +5,7 @@ I am doing my Masters in Geomatics Engineering at [ETH Zurich](https://ethz.ch).
 - [**Avalanche PRA Mapping**](https://devam29.github.io/projects/avalanche-pra.html): deep learning for polygon-based potential avalanche release area mapping across return periods and global DEM transfer. MSc Thesis, ETH Zurich & WSL-SLF
 - [**MapSAM2**](https://doi.org/10.1109/TGRS.2026.3678420): adapting SAM2 for automatic segmentation of historical map images and time series. IEEE TGRS 2026
 - [**GNSS Heavy Precipitation**](https://devam29.github.io/projects/gnss-precipitation.html): detecting short-term heavy rainfall from GNSS Zenith Wet Delay and ERA5 across Europe. This was my semester project and I continued working later as a Research Assistant for 7 more month. The work is submitted to journal for publication. [Code](https://github.com/devam29/gnss-precipitation-detection) · [Interactive Map](https://devam29.github.io/gnss_map_visualization/)
-- [**Plant Functional Traits**](https://devam29.github.io/projects/plant-traits.html): global mapping of 37 plant functional traits at 1 km and 22 km toward `planttraits.earth` v2. This is my second semester project. [Code](https://github.com/devam29/plant-traits-earth-v2)
+- [**Plant Functional Traits**](https://devam29.github.io/projects/plant-traits.html): global mapping of 37 plant functional traits at 1 km and 22 km toward `planttraits.earth` v2. This is my second semester project. [Code](https://github.com/devam29/plant-traits-earth-v2) · [Interactive Map](https://devam29.github.io/projects/plant-traits.html#trait-map)
 
 **Built on the side**
 
